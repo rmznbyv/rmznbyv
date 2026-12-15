@@ -1,24 +1,28 @@
-# Ramazan Abiyev
+<h1 align="center">Ramazan Abiyev</h1>
 
-I build interactive desktop and web applications. My projects include a macOS live wallpaper written in Rust, a browser chat app built with Firebase, and a sign-in interface prototype.
+<p align="center">I build interactive desktop and web apps with Rust and JavaScript.</p>
 
-## Featured project
+<h2 align="center">Stillwater Koi</h2>
 
-### [Stillwater Koi](https://github.com/rmznbyv/stillwater-koi)
+<p align="center">An interactive koi pond and live wallpaper for Apple silicon Macs.</p>
 
-An interactive koi pond and live wallpaper for Apple silicon Macs. Move the pointer to send ripples across the water, click to feed the fish, or let the pond swim behind your desktop icons.
+<p align="center">
+  <a href="https://github.com/rmznbyv/stillwater-koi">
+    <img src="https://raw.githubusercontent.com/rmznbyv/stillwater-koi/main/assets/pond-demo.webp" width="720" alt="Koi swim through a pond as it changes between cinematic, ASCII, pixel art, ink, watercolor, and neon styles.">
+  </a>
+</p>
 
-[![Stillwater Koi in ASCII Pro mode, with green and amber fish among lily pads](https://raw.githubusercontent.com/rmznbyv/stillwater-koi/main/assets/ascii-pro.png)](https://github.com/rmznbyv/stillwater-koi)
+<p align="center">
+  <a href="https://github.com/rmznbyv/stillwater-koi/releases"><strong>Download for macOS</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/rmznbyv/stillwater-koi">Source code</a>
+</p>
 
-Built with **Rust** and **raylib**. The pond has seven visual styles and can follow your Mac’s day–night cycle.
-
-[Download for macOS](https://github.com/rmznbyv/stillwater-koi/releases) · [Explore the source](https://github.com/rmznbyv/stillwater-koi)
+Move the pointer to make ripples, click to feed the fish, or let the pond swim behind your desktop icons. Built with **Rust** and **raylib**.
 
 ## Web projects
 
-| Project | What it does |
-| --- | --- |
-| [Firebase Chat](https://github.com/rmznbyv/Firebase-Chat) | A browser chat app built with vanilla JavaScript and Firebase. |
-| [Login App](https://github.com/rmznbyv/login-app) | A UI prototype for sign-in and registration screens. |
+- **[Firebase Chat](https://github.com/rmznbyv/Firebase-Chat)** · Browser chat built with vanilla JavaScript and Firebase.
+- **[Login App](https://github.com/rmznbyv/login-app)** · Sign-in and registration UI prototype.
 
-[Browse all repositories](https://github.com/rmznbyv?tab=repositories)
+[Browse all repositories →](https://github.com/rmznbyv?tab=repositories)
