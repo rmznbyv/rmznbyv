@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="246" viewBox="0 0 840 246" role="img" aria-labelledby="title">
+<title id="title">Ramazan Abiyev — Desktop and web applications</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0A1320"/><stop offset="1" stop-color="#122F36"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#28776F" stop-opacity=".55"/><stop offset="1" stop-color="#28776F" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="840" height="246" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="840" height="246" fill="url(#bg)"/>
+<ellipse cx="764" cy="107" rx="272" ry="234" fill="url(#glow)"/>
+<g fill="none" stroke="#7DDAC6" opacity=".28">
+<ellipse cx="754" cy="126" rx="65" ry="39" transform="rotate(-30 754 126)"/>
+<ellipse cx="754" cy="126" rx="95" ry="63" transform="rotate(-30 754 126)"/>
+<ellipse cx="754" cy="126" rx="125" ry="88" transform="rotate(-30 754 126)"/>
+<ellipse cx="754" cy="126" rx="156" ry="113" transform="rotate(-30 754 126)"/>
+<ellipse cx="754" cy="126" rx="188" ry="138" transform="rotate(-30 754 126)"/>
+</g>
+<circle cx="706" cy="88" r="4" fill="#9AF2D9"/>
+<circle cx="790" cy="185" r="3" fill="#9AF2D9"/>
+<path d="M52 59h24" stroke="#86E5CD" stroke-width="2"/>
+<text x="90" y="64" fill="#A3E9DA" font-family="monospace" font-size="19" letter-spacing="2">@rmznbyv</text>
+<text x="48" y="139" fill="#F2F8F7" font-family="Georgia,serif" font-size="74" letter-spacing="-2">Ramazan Abiyev</text>
+<text x="52" y="188" fill="#BCD2D5" font-family="system-ui,sans-serif" font-size="26">Desktop and web applications</text>
+</g>
+<rect x=".5" y=".5" width="839" height="245" rx="22" fill="none" stroke="#41616A"/>
+</svg>
